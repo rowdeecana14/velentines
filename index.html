@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beloved Wife</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="intro-container">
+        <div class="loader-wrapper">
+            <div class="heart-loader"></div>
+            <div class="heart-ripple"></div>
+            <div class="heart-ripple" style="animation-delay: 0.5s;"></div>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <div class="flowers-container">
+            <!-- Flower Bouquet GIF -->
+            <div class="flower flower-central"></div>
+        </div>
+
+        <!-- Interactive Envelope -->
+        <div class="envelope-wrapper" onclick="toggleCard(this)">
+            <div class="envelope">
+                <div class="envelope-back"></div>
+                <div class="letter">
+                    <div id="greeting-text"></div>
+                </div>
+                <div class="envelope-body"></div>
+                <div class="flap"></div>
+                <div class="ribbon"></div>
+            </div>
+            <div class="click-label">
+                Click to Open 💌
+            </div>
+            <div class="close-label">
+                Click to Close 🔙
+            </div>
+        </div>
+
+        <!-- Image Gallery Carousel -->
+        <div id="gallery-container">
+            <!-- Slides injected via JS -->
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="background-music" loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div id="background-effects"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
